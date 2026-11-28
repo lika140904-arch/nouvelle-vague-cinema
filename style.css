@@ -193,3 +193,10 @@ header p {
     color: #888;
     font-weight: bold;
 }
+.movie-poster {
+    width: 100%;          /* Картинка занимает всю ширину карточки */
+    height: 350px;        /* Фиксированная высота, чтобы карточки были ровными */
+    object-fit: cover;    /* Картинка обрезается, но не сплющивается */
+    border-radius: 4px;   /* Легкое скругление углов */
+    margin-bottom: 15px;
+}
