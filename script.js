@@ -87,7 +87,7 @@ const database = {
                 title: "Моя ночь у Мод",
                 year: 1969,
                 genre: "Драма",
-                poster: "https://picsum.photos/id/90/400/600",
+                poster: "images/Nuit_maud.jpg",
                 description: "Интеллектуальная беседа двух мужчин о женщинах и любви."
             }
         ]
