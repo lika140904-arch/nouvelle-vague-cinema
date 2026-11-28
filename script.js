@@ -61,7 +61,7 @@ const database = {
                 title: "Счастье",
                 year: 1965,
                 genre: "Драма",
-                poster: "https://picsum.photos/id/70/400/600",
+                poster: "images/images (12).jpeg",
                 description: "Идиллия семейной жизни, которая разрушается в один миг."
             }
         ]
