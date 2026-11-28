@@ -11,6 +11,45 @@ body {
     line-height: 1.6;
 }
 
+/* Стили для постеров в карточках фильмов */
+.movie-poster {
+    width: calc(100% + 50px);
+    margin-left: -25px;
+    margin-top: -25px;
+    margin-bottom: 15px;
+    aspect-ratio: 2 / 3; /* Это магия! Задает пропорции настоящего постера */
+    object-fit: cover; /* Обрезает лишнее, не искажая картинку */
+    border-bottom: 1px solid #333;
+}
+
+/* Блок с жанром и годом */
+.movie-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 10px;
+}
+
+/* Плашка с жанром */
+.movie-meta .genre {
+    background-color: #444;
+    color: #fff;
+    padding: 4px 10px;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 3px;
+}
+
+/* Год */
+.movie-meta .year {
+    position: static; 
+    font-size: 1.1rem;
+    color: #888;
+    font-weight: bold;
+}
 header {
     text-align: center;
     padding: 60px 20px;
