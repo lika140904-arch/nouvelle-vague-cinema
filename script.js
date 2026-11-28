@@ -120,7 +120,7 @@ const database = {
                 title: "Париж принадлежит нам",
                 year: 1961,
                 genre: "Детектив",
-                poster: "https://picsum.photos/id/120/400/600",
+                poster: "images/220x330.jpeg",
                 description: "История о молодой женщине, которая ищет в Париже таинственную картину."
             },
             {
