@@ -74,7 +74,7 @@ const database = {
                 title: "Хиросима, моя любовь",
                 year: 1959,
                 genre: "Романтическая драма",
-                poster: "https://picsum.p",
+                poster: "images/7311_big.jpg",
                 description: "Любовь актрисы и японского архитектора на фоне трагедии Хиросимы."
             }
         ]
