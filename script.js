@@ -21,7 +21,7 @@ const database = {
                 title: "Презрение",
                 year: 1963,
                 genre: "Драма",
-                poster: "https://picsum.photos/id/30/400/600",
+                poster: "576x.jpeg",
                 description: "История разрушения брака на фоне съемок фильма. Один из самых красивых фильмов Годара."
             }
         ]
