@@ -7,7 +7,7 @@ const database = {
                 title: "На последнем дыхании",
                 year: 1960,
                 genre: "Криминальная драма",
-                poster: "https://picsum.photos/id/10/400/600",
+                poster: "images/6190794058.jpg",
                 description: "История молодого гангстера и его девушки. Манифест Французской новой волны."
             },
             {
