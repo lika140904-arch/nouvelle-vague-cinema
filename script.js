@@ -100,7 +100,7 @@ const database = {
                 title: "Мой дядя",
                 year: 1958,
                 genre: "Комедия",
-                poster: "https://picsum.photos/id/100/400/600",
+                poster: "images/11972_big.jpg",
                 description: "Оскароносная комедия о столкновении мира ультрасовременного дома и уютного старомодного квартала."
             },
             {
