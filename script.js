@@ -54,7 +54,7 @@ const database = {
                 title: "Клео от 5 до 7",
                 year: 1962,
                 genre: "Драма",
-                poster: "https://picsum.photos/id/60/400/600",
+                poster: "images/Клео_от_5_до_7-1.jpg",
                 description: "Два часа из жизни певицы, ожидающей результаты медицинского анализа."
             },
             {
@@ -74,8 +74,8 @@ const database = {
                 title: "Хиросима, моя любовь",
                 year: 1959,
                 genre: "Романтическая драма",
-                poster: "https://picsum.photos/id/80/400/600",
-                description: "История любви французской актрисы и японского архитектора на фоне трагедии Хиросимы."
+                poster: "https://picsum.p",
+                description: "Любовь актрисы и японского архитектора на фоне трагедии Хиросимы."
             }
         ]
     },
