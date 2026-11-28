@@ -107,7 +107,7 @@ const database = {
                 title: "Время развлечений",
                 year: 1967,
                 genre: "Комедия",
-                poster: "https://picsum.photos/id/110/400/600",
+                poster: "images/images (9).jpeg",
                 description: "Футуристическая комедия о том, как люди не умеют ценить простые радости жизни."
             }
         ]
