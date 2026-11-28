@@ -14,7 +14,7 @@ const database = {
                 title: "Безумный Пьеро",
                 year: 1965,
                 genre: "Криминальная драма",
-                poster: "https://picsum.photos/id/20/400/600",
+                poster: "images/6193419839.jpg",
                 description: "Криминальная драма с элементами абсурда, рассказывающая о бегстве пары от гангстеров."
             },
             {
