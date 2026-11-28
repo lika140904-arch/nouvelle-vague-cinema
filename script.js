@@ -41,7 +41,7 @@ const database = {
                 title: "Жюль и Джим",
                 year: 1962,
                 genre: "Романтическая драма",
-                poster: "https://picsum.photos/id/50/400/600",
+                poster: "images/zhyul-i-dzhim-poster.jpg",
                 description: "История любовного треугольника, охватывающая несколько десятилетий."
             }
         ]
