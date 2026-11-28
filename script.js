@@ -21,7 +21,7 @@ const database = {
                 title: "Презрение",
                 year: 1963,
                 genre: "Драма",
-                poster: "576x.jpeg",
+                poster: "images/576x.jpeg",
                 description: "История разрушения брака на фоне съемок фильма. Один из самых красивых фильмов Годара."
             }
         ]
@@ -34,7 +34,7 @@ const database = {
                 title: "400 ударов",
                 year: 1959,
                 genre: "Драма",
-                poster: "7095_big.jpg",
+                poster: "images/7095_big.jpg",
                 description: "Автобиографичная история подростка Антуана Дуанеля. Пронзительный взгляд на детство."
             },
             {
