@@ -34,7 +34,7 @@ const database = {
                 title: "400 ударов",
                 year: 1959,
                 genre: "Драма",
-                poster: "https://picsum.photos/id/40/400/600",
+                poster: "7095_big.jpg",
                 description: "Автобиографичная история подростка Антуана Дуанеля. Пронзительный взгляд на детство."
             },
             {
